@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <!-- 封面模板 2/3：场景图型（人物位=剪影占位，可整组替换为真实素材） -->
+  <rect id="bg" width="1080" height="1920" fill="#1F2A44"/>
+  <rect id="scene-frame" x="120" y="640" width="840" height="680" rx="24" fill="#3A4A6B"/>
+  <clipPath id="scene-clip"><rect x="120" y="640" width="840" height="680" rx="24"/></clipPath>
+  <g clip-path="url(#scene-clip)">
+    <circle id="scene-sun" cx="820" cy="760" r="90" fill="#E4572E" opacity="0.85"/>
+    <!-- 人物剪影占位 -->
+    <g id="silhouette-placeholder" fill="#5A6B8C">
+      <ellipse cx="480" cy="880" rx="80" ry="80"/>
+      <path d="M 340 1320 Q 340 980 480 980 Q 620 980 620 1320 Z"/>
+    </g>
+    <text id="scene-label" x="760" y="1260" font-family="Noto Sans SC" font-size="36" fill="#8A93A6" text-anchor="middle">人物位 · 剪影占位</text>
+  </g>
+  <text id="series-name" x="540" y="420" font-family="Noto Sans SC" font-size="56" font-weight="700" fill="#E4572E" text-anchor="middle">会员故事系列</text>
+  <text id="episode" x="540" y="520" font-family="Noto Sans SC" font-size="48" font-weight="500" fill="#8A93A6" text-anchor="middle">第 1 期</text>
+  <text id="cover-title" x="540" y="1480" font-family="Noto Sans SC" font-size="92" font-weight="700" fill="#F5F6F8" text-anchor="middle">会员企业访谈</text>
+  <!-- 底部遮挡区 y>1632：本区无标题 -->
+</svg>

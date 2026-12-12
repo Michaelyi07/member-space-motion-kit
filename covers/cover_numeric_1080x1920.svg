@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <!-- 封面模板 3/3：数字型（数字为变量，期数/亮点数可改） -->
+  <rect id="bg" width="1080" height="1920" fill="#1F2A44"/>
+  <rect id="accent-band" x="0" y="1120" width="1080" height="24" fill="#E4572E"/>
+  <!-- 顶部遮挡区 y<288：本区无标题 -->
+  <text id="series-name" x="540" y="420" font-family="Noto Sans SC" font-size="56" font-weight="700" fill="#E4572E" text-anchor="middle">功能介绍系列</text>
+  <text id="episode" x="540" y="520" font-family="Noto Sans SC" font-size="48" font-weight="500" fill="#8A93A6" text-anchor="middle">第 1 期</text>
+  <text id="big-number" x="540" y="1010" font-family="Noto Sans SC" font-size="420" font-weight="700" fill="#F5F6F8" text-anchor="middle">01</text>
+  <text id="cover-title" x="540" y="1330" font-family="Noto Sans SC" font-size="88" font-weight="700" fill="#F5F6F8" text-anchor="middle">三个新功能</text>
+  <text id="cover-subtitle" x="540" y="1470" font-family="Noto Sans SC" font-size="48" font-weight="500" fill="#8A93A6" text-anchor="middle">上线首期盘点</text>
+  <!-- 底部遮挡区 y>1632：本区无标题 -->
+</svg>

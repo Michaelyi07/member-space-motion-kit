@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <!-- 安全区标注图：上下各 15% 界面遮挡区（y&lt;288 / y&gt;1632）标题禁入 -->
+  <rect width="1080" height="1920" fill="#1F2A44"/>
+  <rect x="0" y="0" width="1080" height="288" fill="#E4572E" opacity="0.35"/>
+  <rect x="0" y="1632" width="1080" height="288" fill="#E4572E" opacity="0.35"/>
+  <line x1="0" y1="288" x2="1080" y2="288" stroke="#E4572E" stroke-width="4" stroke-dasharray="16 10"/>
+  <line x1="0" y1="1632" x2="1080" y2="1632" stroke="#E4572E" stroke-width="4" stroke-dasharray="16 10"/>
+  <text x="540" y="150" font-family="Noto Sans SC" font-size="44" font-weight="700" fill="#F5F6F8" text-anchor="middle">顶部遮挡区 15%（y&lt;288）标题禁入</text>
+  <text x="540" y="1800" font-family="Noto Sans SC" font-size="44" font-weight="700" fill="#F5F6F8" text-anchor="middle">底部遮挡区 15%（y&gt;1632）标题禁入</text>
+  <rect x="140" y="380" width="800" height="120" fill="none" stroke="#F5F6F8" stroke-width="3"/>
+  <text x="540" y="460" font-family="Noto Sans SC" font-size="48" fill="#F5F6F8" text-anchor="middle">标题安全区（y=288..1632）</text>
+</svg>
