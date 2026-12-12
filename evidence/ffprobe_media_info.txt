@@ -1,0 +1,136 @@
+=== video/portrait/MemberSpace_Intro_1080x1920_v1_20261212.mp4 ===
+{
+    "streams": [
+        {
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "nb_frames": "90"
+        }
+    ],
+    "format": {
+        "duration": "3.000000",
+        "size": "35182"
+    }
+}
+=== video/portrait/MemberSpace_Outro_1080x1920_v1_20261212.mp4 ===
+{
+    "streams": [
+        {
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "nb_frames": "150"
+        }
+    ],
+    "format": {
+        "duration": "5.000000",
+        "size": "57535"
+    }
+}
+=== video/portrait/MemberSpace_Intro_1080x1920_v1_20261212_alpha.mov ===
+{
+    "streams": [
+        {
+            "codec_name": "prores",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuva444p12le",
+            "r_frame_rate": "30/1",
+            "nb_frames": "90"
+        }
+    ],
+    "format": {
+        "duration": "3.000000",
+        "size": "15191993"
+    }
+}
+=== video/portrait/MemberSpace_Outro_1080x1920_v1_20261212_alpha.mov ===
+{
+    "streams": [
+        {
+            "codec_name": "prores",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuva444p12le",
+            "r_frame_rate": "30/1",
+            "nb_frames": "150"
+        }
+    ],
+    "format": {
+        "duration": "5.000000",
+        "size": "38092013"
+    }
+}
+=== video/landscape/MemberSpace_Intro_1920x1080_v1_20261212.mp4 ===
+{
+    "streams": [
+        {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "nb_frames": "90"
+        }
+    ],
+    "format": {
+        "duration": "3.000000",
+        "size": "22310"
+    }
+}
+=== video/landscape/MemberSpace_Outro_1920x1080_v1_20261212.mp4 ===
+{
+    "streams": [
+        {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "nb_frames": "150"
+        }
+    ],
+    "format": {
+        "duration": "5.000000",
+        "size": "34279"
+    }
+}
+=== video/landscape/MemberSpace_Intro_1920x1080_v1_20261212_alpha.mov ===
+{
+    "streams": [
+        {
+            "codec_name": "prores",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuva444p12le",
+            "r_frame_rate": "30/1",
+            "nb_frames": "90"
+        }
+    ],
+    "format": {
+        "duration": "3.000000",
+        "size": "9174014"
+    }
+}
+=== video/landscape/MemberSpace_Outro_1920x1080_v1_20261212_alpha.mov ===
+{
+    "streams": [
+        {
+            "codec_name": "prores",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuva444p12le",
+            "r_frame_rate": "30/1",
+            "nb_frames": "150"
+        }
+    ],
+    "format": {
+        "duration": "5.000000",
+        "size": "23547838"
+    }
+}

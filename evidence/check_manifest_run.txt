@@ -1,0 +1,9 @@
+[PASS] G1 covers-title-safe-zone: 3/3 covers, all text y in [288,1632]
+[PASS] G2 subtitle-px>=48: primary=52px emphasis=60px floor=48px (samples carry normalized assertions)
+[PASS] G3 media-info-live: 8/8 files probed live: 3s/90f + 5s/150f @30fps, alpha=yuva444, evidence cross-checked
+[PASS] G4 overlay-evidence: 8/8 overlay screenshots
+[PASS] G5 subtitle-samples: 4/4 sample PNGs present
+[PASS] G6 desensitize: 14 text files scanned clean
+[PASS] G7 deliverable-manifest: 31/31 files present
+
+TOTAL: 7/7 gates PASS
