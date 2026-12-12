@@ -1,0 +1,4 @@
+render/scratch/
+__pycache__/
+*.pyc
+evidence/base_*.mp4

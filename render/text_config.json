@@ -1,0 +1,39 @@
+{
+  "product_title": "会员空间平台",
+  "series_name": "功能介绍系列",
+  "episode": "第 1 期",
+  "outro_cta": "扫码进入会员端",
+  "outro_next_label": "下期预告",
+  "outro_next_title": "会员数据中台：会员画像一键生成",
+  "qr_label": "二维码占位",
+  "subtitle_primary": "会员空间平台，让资源对接更简单",
+  "subtitle_emphasis": "本期聚焦：竖版短视频模板",
+  "subtitle_colors": {
+    "primary_bar": "#101828",
+    "primary_bar_alpha": 0.82,
+    "primary_text": "#F5F6F8",
+    "primary_border": "#F5F6F8",
+    "emphasis_bar": "#E4572E",
+    "emphasis_bar_alpha": 0.92,
+    "emphasis_text": "#FFFFFF"
+  },
+  "colors": {
+    "bg": "#1F2A44",
+    "accent": "#E4572E",
+    "text": "#F5F6F8",
+    "muted": "#8A93A6",
+    "silhouette": "#3A4A6B"
+  },
+  "fonts": {
+    "bold": "../fonts/NotoSansSC-Bold.otf",
+    "medium": "../fonts/NotoSansSC-Medium.otf"
+  },
+  "fps": 30,
+  "sizes": {
+    "portrait": [1080, 1920],
+    "landscape": [1920, 1080]
+  },
+  "safe_zone_ratio": 0.15,
+  "subtitle_min_px": 48,
+  "subtitle_px": { "primary": 52, "emphasis": 60 }
+}
